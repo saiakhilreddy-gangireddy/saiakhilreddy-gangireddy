@@ -1,4 +1,4 @@
-# Sai Akhil Reddy 
+# Sai Reddy 
 **Senior Embedded Software / Firmware Engineer**
 
 Embedded firmware engineer with 6+ years building production-grade software for autonomous machines, industrial systems, railway measurement, and RF wireless power. Currently at Caterpillar, working on autonomous heavy equipment.
